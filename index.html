@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prohibition Hemp Co. — Brand Identity &amp; Web Concept Deck</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600&family=Oswald:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --charcoal: #141210;
+      --espresso: #1C1815;
+      --panel: #221D19;
+      --cream: #F3EDE0;
+      --cream-muted: #B8AE9E;
+      --gold: #C59B43;
+      --gold-bright: #DFBE74;
+      --gold-dim: rgba(197, 155, 67, 0.28);
+      --sage: #4A5D4E;
+      --crimson: #8C2D2D;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--charcoal);
+      color: var(--cream);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+    }
+
+    /* Presentation Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15, 13, 11, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--gold-dim);
+      padding: 12px 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .topbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: 'Cinzel', serif;
+      font-size: 14px;
+      letter-spacing: 0.12em;
+      color: var(--gold-bright);
+    }
+    .topbar-brand img { height: 32px; }
+    .topbar-nav {
+      display: flex;
+      gap: 24px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--cream-muted);
+    }
+    .topbar-nav a:hover { color: var(--gold-bright); }
+    .topbar-cta {
+      background: linear-gradient(135deg, #DFBE74, #C59B43);
+      color: #141210;
+      padding: 9px 18px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+
+    /* Cover Hero */
+    .cover {
+      padding: 76px 36px;
+      border-bottom: 1px solid var(--gold-dim);
+      background:
+        radial-gradient(circle at 75% 30%, rgba(197, 155, 67, 0.08), transparent 50%),
+        linear-gradient(180deg, #141210 0%, #191512 100%);
+    }
+    .cover-box {
+      max-width: 1240px;
+      margin: 0 auto;
+      border: 1px solid var(--gold-dim);
+      padding: 56px 48px;
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .cover-box::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(197, 155, 67, 0.14);
+      pointer-events: none;
+    }
+    .kicker {
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+    .cover h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(32px, 4.2vw, 52px);
+      line-height: 1.1;
+      margin-bottom: 18px;
+    }
+    .cover p {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px;
+      color: var(--cream-muted);
+      margin-bottom: 28px;
+      max-width: 560px;
+    }
+    .deliverable-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .deliverable-pills span {
+      border: 1px solid var(--gold-dim);
+      padding: 6px 14px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      color: var(--cream);
+      background: rgba(255,255,255,0.02);
+    }
+    .cover-emblem-card {
+      text-align: center;
+      background: rgba(15, 13, 11, 0.6);
+      border: 1px solid var(--gold-dim);
+      padding: 32px;
+    }
+    .cover-emblem-card img { width: 190px; max-width: 100%; }
+    .cover-emblem-caption {
+      margin-top: 16px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+    }
+
+    /* Section Shell */
+    .deck-section {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 80px 36px;
+      border-bottom: 1px solid rgba(197, 155, 67, 0.16);
+    }
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 42px;
+      flex-wrap: wrap;
+    }
+    .sec-num {
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.22em;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .sec-title {
+      font-family: 'Cinzel', serif;
+      font-size: 32px;
+      letter-spacing: 0.04em;
+    }
+    .sec-desc {
+      max-width: 480px;
+      font-size: 14px;
+      color: var(--cream-muted);
+    }
+
+    /* 01. Logo Grid */
+    .bg-switcher {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 24px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      color: var(--cream-muted);
+    }
+    .bg-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid var(--gold-dim);
+      cursor: pointer;
+    }
+    .logo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .logo-card {
+      border: 1px solid var(--gold-dim);
+      background: var(--espresso);
+      display: flex;
+      flex-direction: column;
+    }
+    .logo-stage {
+      min-height: 210px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 26px;
+      transition: background-color 0.25s;
+    }
+    .logo-stage.light { background: var(--cream); }
+    .logo-stage.dark { background: #141210; }
+    .logo-stage.sage { background: var(--sage); }
+    .logo-stage img { max-width: 100%; max-height: 155px; object-fit: contain; }
+    .logo-meta {
+      padding: 14px 18px;
+      border-top: 1px solid var(--gold-dim);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+    }
+    .logo-meta strong {
+      font-family: 'Oswald', sans-serif;
+      letter-spacing: 0.1em;
+      font-weight: 500;
+      color: var(--cream);
+    }
+    .logo-meta span { color: var(--gold); font-size: 11px; }
+
+    /* 02. Brand Identity */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+    .swatch {
+      border: 1px solid var(--gold-dim);
+      background: var(--espresso);
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .swatch:hover { transform: translateY(-3px); border-color: var(--gold); }
+    .swatch-color { height: 105px; }
+    .swatch-info { padding: 12px; }
+    .swatch-name {
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      color: var(--cream);
+      margin-bottom: 4px;
+    }
+    .swatch-hex { font-size: 12px; color: var(--gold-bright); font-family: monospace; }
+    .swatch-role { font-size: 11px; color: var(--cream-muted); margin-top: 4px; }
+
+    .type-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-bottom: 44px;
+    }
+    .type-card {
+      border: 1px solid var(--gold-dim);
+      background: var(--espresso);
+      padding: 28px;
+    }
+    .type-tag {
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+    .type-specimen-cinzel { font-family: 'Cinzel', serif; font-size: 32px; letter-spacing: 0.08em; margin-bottom: 8px; }
+    .type-specimen-playfair { font-family: 'Playfair Display', serif; font-style: italic; font-size: 26px; margin-bottom: 8px; }
+    .type-specimen-oswald { font-family: 'Oswald', sans-serif; font-size: 26px; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 8px; }
+    .type-specimen-inter { font-family: 'Inter', sans-serif; font-size: 16px; color: #D9D1C3; margin-bottom: 8px; }
+
+    .elements-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .element-box {
+      border: 1px solid var(--gold-dim);
+      padding: 24px;
+      background: #171412;
+      text-align: center;
+    }
+    .element-box h4 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      color: var(--gold-bright);
+      margin-top: 14px;
+    }
+    .element-box p { font-size: 12px; color: var(--cream-muted); margin-top: 4px; }
+
+    /* 03. Mockups & Social Ads */
+    .mockup-showcase {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      margin-bottom: 48px;
+    }
+    .mockup-card {
+      border: 1px solid var(--gold-dim);
+      background: var(--espresso);
+      overflow: hidden;
+    }
+    .mockup-card img { width: 100%; display: block; aspect-ratio: 4 / 3; object-fit: cover; }
+    .mockup-card-body { padding: 20px 24px; }
+    .mockup-card-body h3 { font-family: 'Cinzel', serif; font-size: 20px; margin-bottom: 6px; }
+    .mockup-card-body p { font-size: 13px; color: var(--cream-muted); }
+
+    .hero-wide-card {
+      border: 1px solid var(--gold-dim);
+      background: var(--espresso);
+      margin-bottom: 48px;
+    }
+    .hero-wide-card img { width: 100%; display: block; max-height: 430px; object-fit: cover; }
+    .hero-wide-caption { padding: 18px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+
+    .ads-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .ad-frame {
+      aspect-ratio: 1 / 1;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--gold);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 24px;
+      background-size: cover;
+      background-position: center;
+    }
+    .ad-frame::after {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border: 1px solid rgba(223, 190, 116, 0.45);
+      pointer-events: none;
+    }
+    .ad-1 {
+      background-image: linear-gradient(180deg, rgba(16,14,12,0.88) 0%, rgba(16,14,12,0.35) 50%, rgba(16,14,12,0.92) 100%), url('assets/packaging-mockup.jpg');
+    }
+    .ad-2 {
+      background-image: linear-gradient(180deg, rgba(16,14,12,0.75) 0%, rgba(16,14,12,0.45) 50%, rgba(16,14,12,0.94) 100%), url('assets/hero-banner.jpg');
+    }
+    .ad-3 {
+      background-image: linear-gradient(180deg, rgba(16,14,12,0.86) 0%, rgba(16,14,12,0.28) 52%, rgba(16,14,12,0.92) 100%), url('assets/merch-mockup.jpg');
+    }
+    .ad-top, .ad-bottom { position: relative; z-index: 2; }
+    .ad-pill {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--charcoal);
+      padding: 3px 10px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+    }
+    .ad-headline {
+      font-family: 'Cinzel', serif;
+      font-size: 21px;
+      line-height: 1.2;
+      color: var(--cream);
+      margin-bottom: 8px;
+    }
+    .ad-sub {
+      font-size: 12px;
+      color: #D7CFC0;
+    }
+
+    /* 04. Desktop & Mobile Website Concept */
+    .web-concept-grid {
+      display: grid;
+      grid-template-columns: 1.55fr 0.75fr;
+      gap: 32px;
+      align-items: start;
+    }
+    .browser-frame {
+      border: 1px solid var(--gold-dim);
+      background: #0E0C0A;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 24px 50px rgba(0,0,0,0.55);
+    }
+    .browser-bar {
+      background: #1C1916;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--gold-dim);
+    }
+    .dots { display: flex; gap: 6px; }
+    .dots span { width: 9px; height: 9px; border-radius: 50%; background: #4D453B; }
+    .url-bar {
+      background: #12100E;
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 4px 18px;
+      font-size: 11px;
+      color: var(--cream-muted);
+      border-radius: 3px;
+    }
+    .iframe-wrap {
+      height: 620px;
+      overflow: hidden;
+      position: relative;
+      background: var(--charcoal);
+    }
+    .desktop-iframe {
+      width: 140%;
+      height: 140%;
+      transform: scale(0.714);
+      transform-origin: top left;
+      border: none;
+    }
+
+    .phone-frame {
+      border: 6px solid #2A2520;
+      border-radius: 30px;
+      overflow: hidden;
+      background: var(--charcoal);
+      box-shadow: 0 24px 50px rgba(0,0,0,0.6);
+      max-width: 340px;
+      margin: 0 auto;
+    }
+    .phone-notch {
+      background: #0D0B0A;
+      height: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .phone-notch span { width: 64px; height: 5px; border-radius: 4px; background: #2D2721; }
+    .phone-iframe {
+      width: 100%;
+      height: 598px;
+      border: none;
+      display: block;
+    }
+
+    .open-proto-row {
+      margin-top: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 24px;
+      border: 1px solid var(--gold-dim);
+      background: var(--espresso);
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .toast-copy {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--gold);
+      color: var(--charcoal);
+      padding: 10px 16px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      display: none;
+      z-index: 200;
+    }
+
+    @media (max-width: 1024px) {
+      .cover-box, .logo-grid, .type-grid, .mockup-showcase, .ads-grid, .web-concept-grid, .elements-grid { grid-template-columns: 1fr; }
+      .palette-grid { grid-template-columns: repeat(2, 1fr); }
+      .topbar-nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <img src="logos/emblem-icon-color.svg" alt="PHC Crest" />
+      <span>PROHIBITION HEMP CO. — BRAND DECK</span>
+    </div>
+    <nav class="topbar-nav">
+      <a href="#logos">01. Logos</a>
+      <a href="#identity">02. Brand Identity</a>
+      <a href="#marketing">03. Marketing &amp; Mockups</a>
+      <a href="#website">04. Website Concept</a>
+    </nav>
+    <a href="website-concept.html" target="_blank" class="topbar-cta">Open Full Prototype ↗</a>
+  </header>
+
+  <section class="cover">
+    <div class="cover-box">
+      <div>
+        <div class="kicker">Visual Brand Identity &amp; Digital Concept • Est. 2026</div>
+        <h1>Prohibition Hemp Co.</h1>
+        <p>A rebellious yet refined visual identity fusing 1920s American Speakeasy heritage with modern luxury apothecary craft—built to command national recognition beyond generic smoke-shop clichés.</p>
+        <div class="deliverable-pills">
+          <span>01. Full Logo Suite (SVG)</span>
+          <span>02. Color &amp; Type System</span>
+          <span>03. Packaging, Merch &amp; Ads</span>
+          <span>04. Desktop &amp; Mobile Web</span>
+        </div>
+      </div>
+      <div class="cover-emblem-card">
+        <img src="logos/secondary-badge-color.svg" alt="Prohibition Hemp Co. Seal" />
+        <div class="cover-emblem-caption">Resilience • Freedom • Independence</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 01: LOGOS -->
+  <section class="deck-section" id="logos">
+    <div class="sec-head">
+      <div>
+        <div class="sec-num">DELIVERABLE 01</div>
+        <h2 class="sec-title">Logo Design Suite</h2>
+      </div>
+      <p class="sec-desc">Complete modular system covering horizontal, stacked, heritage seal, and standalone emblem lockups across full-color and single-color applications.</p>
+    </div>
+
+    <div class="bg-switcher">
+      <span>PREVIEW SURFACE:</span>
+      <button class="bg-dot" style="background:#F3EDE0;" title="Cream Paper" onclick="setLogoStage('light')"></button>
+      <button class="bg-dot" style="background:#141210;" title="Speakeasy Charcoal" onclick="setLogoStage('dark')"></button>
+      <button class="bg-dot" style="background:#4A5D4E;" title="Botanical Sage" onclick="setLogoStage('sage')"></button>
+    </div>
+
+    <div class="logo-grid">
+      <div class="logo-card">
+        <div class="logo-stage light" data-dynamic="true">
+          <img src="logos/primary-horizontal-color.svg" alt="Primary Horizontal Color" />
+        </div>
+        <div class="logo-meta"><strong>Primary Horizontal (Light BG)</strong><span>Full Color</span></div>
+      </div>
+      <div class="logo-card">
+        <div class="logo-stage dark">
+          <img src="logos/primary-horizontal-darkbg.svg" alt="Primary Horizontal Dark BG" />
+        </div>
+        <div class="logo-meta"><strong>Primary Horizontal (Dark BG)</strong><span>Full Color</span></div>
+      </div>
+      <div class="logo-card">
+        <div class="logo-stage light" data-dynamic="true">
+          <img src="logos/primary-stacked-color.svg" alt="Primary Stacked Color" />
+        </div>
+        <div class="logo-meta"><strong>Primary Stacked Lockup</strong><span>Full Color</span></div>
+      </div>
+      <div class="logo-card">
+        <div class="logo-stage dark">
+          <img src="logos/secondary-badge-color.svg" alt="Secondary Heritage Seal Color" />
+        </div>
+        <div class="logo-meta"><strong>Secondary Heritage Seal</strong><span>Full Color</span></div>
+      </div>
+      <div class="logo-card">
+        <div class="logo-stage light" data-dynamic="true">
+          <img src="logos/secondary-badge-mono.svg" alt="Secondary Seal Mono" />
+        </div>
+        <div class="logo-meta"><strong>Secondary Tax Stamp</strong><span>Single Color</span></div>
+      </div>
+      <div class="logo-card">
+        <div class="logo-stage dark">
+          <img src="logos/emblem-icon-color.svg" alt="Standalone Emblem Color" />
+        </div>
+        <div class="logo-meta"><strong>Standalone PHC Crest</strong><span>Full Color</span></div>
+      </div>
+      <div class="logo-card">
+        <div class="logo-stage light" data-dynamic="true">
+          <img src="logos/emblem-icon-mono.svg" alt="Standalone Emblem Mono" />
+        </div>
+        <div class="logo-meta"><strong>Standalone Crest Stamp</strong><span>Single Color</span></div>
+      </div>
+      <div class="logo-card">
+        <div class="logo-stage light" data-dynamic="true">
+          <img src="logos/primary-horizontal-mono-dark.svg" alt="Horizontal Mono Dark" />
+        </div>
+        <div class="logo-meta"><strong>Horizontal Wordmark (Dark Ink)</strong><span>Single Color</span></div>
+      </div>
+      <div class="logo-card">
+        <div class="logo-stage dark">
+          <img src="logos/primary-horizontal-mono-light.svg" alt="Horizontal Mono Light" />
+        </div>
+        <div class="logo-meta"><strong>Horizontal Wordmark (Cream Ink)</strong><span>Single Color</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 02: BRAND IDENTITY -->
+  <section class="deck-section" id="identity">
+    <div class="sec-head">
+      <div>
+        <div class="sec-num">DELIVERABLE 02</div>
+        <h2 class="sec-title">Brand Identity System</h2>
+      </div>
+      <p class="sec-desc">Click any color swatch to copy its Hex value. Typography pairs monumental 1920s engraving serifs with crisp modern compliance UI.</p>
+    </div>
+
+    <div class="palette-grid">
+      <div class="swatch" onclick="copyHex('#141210')">
+        <div class="swatch-color" style="background:#141210; border-bottom:1px solid var(--gold-dim);"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Speakeasy Charcoal</div>
+          <div class="swatch-hex">#141210</div>
+          <div class="swatch-role">Primary Canvas &amp; Ink</div>
+        </div>
+      </div>
+      <div class="swatch" onclick="copyHex('#F3EDE0')">
+        <div class="swatch-color" style="background:#F3EDE0;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Apothecary Cream</div>
+          <div class="swatch-hex">#F3EDE0</div>
+          <div class="swatch-role">Paper Stock &amp; Labels</div>
+        </div>
+      </div>
+      <div class="swatch" onclick="copyHex('#C59B43')">
+        <div class="swatch-color" style="background:#C59B43;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Antique Brass Gold</div>
+          <div class="swatch-hex">#C59B43</div>
+          <div class="swatch-role">Foil Accents &amp; CTAs</div>
+        </div>
+      </div>
+      <div class="swatch" onclick="copyHex('#DFBE74')">
+        <div class="swatch-color" style="background:#DFBE74;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Highlight Gold</div>
+          <div class="swatch-hex">#DFBE74</div>
+          <div class="swatch-role">Metallic Sheen &amp; Hover</div>
+        </div>
+      </div>
+      <div class="swatch" onclick="copyHex('#4A5D4E')">
+        <div class="swatch-color" style="background:#4A5D4E;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Botanical Sage</div>
+          <div class="swatch-hex">#4A5D4E</div>
+          <div class="swatch-role">Hemp Heritage &amp; COA</div>
+        </div>
+      </div>
+      <div class="swatch" onclick="copyHex('#8C2D2D')">
+        <div class="swatch-color" style="background:#8C2D2D;"></div>
+        <div class="swatch-info">
+          <div class="swatch-name">Tax-Stamp Crimson</div>
+          <div class="swatch-hex">#8C2D2D</div>
+          <div class="swatch-role">Limited Reserve Seals</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="type-grid">
+      <div class="type-card">
+        <div class="type-tag">PRIMARY DISPLAY • CINZEL (600–800)</div>
+        <div class="type-specimen-cinzel">PROHIBITION HEMP CO.</div>
+        <p style="font-size:13px; color:var(--cream-muted);">Engraved Roman-Deco proportions used for hero headlines, jar labels, and monumental brand statements.</p>
+      </div>
+      <div class="type-card">
+        <div class="type-tag">EDITORIAL SERIF • PLAYFAIR DISPLAY</div>
+        <div class="type-specimen-playfair">“Crafted for resilience &amp; independence.”</div>
+        <p style="font-size:13px; color:var(--cream-muted);">Warm literary contrast for heritage storytelling, strain tasting notes, and pull-quotes.</p>
+      </div>
+      <div class="type-card">
+        <div class="type-tag">UTILITY STAMP • OSWALD (500)</div>
+        <div class="type-specimen-oswald">BATCH #26-014 • &lt;0.3% Δ9-THC</div>
+        <p style="font-size:13px; color:var(--cream-muted);">Condensed industrial sans-serif for batch numbers, navigation links, potency badges, and weights.</p>
+      </div>
+      <div class="type-card">
+        <div class="type-tag">UI &amp; COMPLIANCE • INTER (400–600)</div>
+        <div class="type-specimen-inter">Third-party lab verified CBD hemp flower. Grown in living organic soil and slow-cured 45 days.</div>
+        <p style="font-size:13px; color:var(--cream-muted);">High-legibility geometric body font for e-commerce checkout, COA tables, and legal disclosures.</p>
+      </div>
+    </div>
+
+    <div class="elements-grid">
+      <div class="element-box">
+        <svg viewBox="0 0 220 110" width="180" height="90">
+          <polygon points="18,8 202,8 212,18 212,92 202,102 18,102 8,92 8,18" fill="none" stroke="#C59B43" stroke-width="2"/>
+          <polygon points="24,14 196,14 206,24 206,86 196,96 24,96 14,86 14,24" fill="none" stroke="#C59B43" stroke-width="0.9" stroke-opacity="0.6"/>
+          <text x="110" y="60" text-anchor="middle" fill="#F3EDE0" font-family="Cinzel, serif" font-size="13" letter-spacing="4">BATCH NO. 026</text>
+        </svg>
+        <h4>Stepped Art Deco Frame</h4>
+        <p>Used on jar labels, gift boxes, and promotional ad borders.</p>
+      </div>
+      <div class="element-box">
+        <svg viewBox="0 0 120 120" width="90" height="90">
+          <circle cx="60" cy="60" r="52" fill="none" stroke="#C59B43" stroke-width="2" stroke-dasharray="4 3"/>
+          <circle cx="60" cy="60" r="42" fill="#8C2D2D" fill-opacity="0.25" stroke="#C59B43" stroke-width="1"/>
+          <text x="60" y="54" text-anchor="middle" fill="#DFBE74" font-family="Oswald, sans-serif" font-size="11" letter-spacing="2">FEDERAL</text>
+          <text x="60" y="70" text-anchor="middle" fill="#F3EDE0" font-family="Oswald, sans-serif" font-size="10" letter-spacing="1.5">COMPLIANT</text>
+        </svg>
+        <h4>Tax-Stamp Compliance Seal</h4>
+        <p>Replaces cheap neon stickers with an authentic 1920s excise stamp.</p>
+      </div>
+      <div class="element-box">
+        <svg viewBox="0 0 160 110" width="140" height="90">
+          <g fill="#C59B43" transform="translate(80,58) scale(0.55)">
+            <path d="M0,-54 C8,-32 8,-2 0,26 C-8,-2 -8,-32 0,-54 Z"/>
+            <path d="M-48,-28 C-28,-17 -12,3 -2,28 C-22,13 -38,-5 -48,-28 Z"/>
+            <path d="M48,-28 C38,-5 22,13 2,28 C12,3 28,-17 48,-28 Z"/>
+            <path d="M-56,16 C-35,15 -16,21 -3,32 C-22,33 -40,27 -56,16 Z"/>
+            <path d="M56,16 C40,27 22,33 3,32 C16,21 35,15 56,16 Z"/>
+          </g>
+        </svg>
+        <h4>Geometric Botanical Motif</h4>
+        <p>Subtle 5-leaflet symmetry suitable for foil embossing &amp; embroidery.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 03: MARKETING & MOCKUPS -->
+  <section class="deck-section" id="marketing">
+    <div class="sec-head">
+      <div>
+        <div class="sec-num">DELIVERABLE 03</div>
+        <h2 class="sec-title">Marketing, Packaging &amp; Merch</h2>
+      </div>
+      <p class="sec-desc">Applied across amber glass flower jars, matte rigid cylinders, heavyweight embroidered apparel, hero photography, and ready-to-run social ads.</p>
+    </div>
+
+    <div class="mockup-showcase">
+      <div class="mockup-card">
+        <img src="assets/packaging-mockup.jpg" alt="CBD Flower Packaging Mockup" />
+        <div class="mockup-card-body">
+          <h3>CBD Flower Packaging Mockup</h3>
+          <p>UV-protective dark amber apothecary jar with brushed brass cap paired with a matte black rigid gift cylinder and antique gold foil Art Deco frame.</p>
+        </div>
+      </div>
+      <div class="mockup-card">
+        <img src="assets/merch-mockup.jpg" alt="Branded Merchandise Mockup" />
+        <div class="mockup-card-body">
+          <h3>Branded Merchandise Mockup</h3>
+          <p>Heavyweight enzyme-washed charcoal t-shirt with full chest Deco crest, structured olive-black canvas cap with woven `PHC` patch, and cotton hangtag.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-wide-card">
+      <img src="assets/hero-banner.jpg" alt="Website Hero Banner" />
+      <div class="hero-wide-caption">
+        <div>
+          <strong style="font-family:'Cinzel', serif; font-size:18px;">Website Hero / Campaign Banner</strong>
+          <div style="font-size:13px; color:var(--cream-muted);">16:9 Speakeasy Apothecary Photography with intentional left-third negative space for headline &amp; CTA contrast.</div>
+        </div>
+        <span class="ad-pill">HERO BANNER ASSET</span>
+      </div>
+    </div>
+
+    <div class="ads-grid">
+      <div class="ad-frame ad-1">
+        <div class="ad-top">
+          <span class="ad-pill">INSTAGRAM FEED • 1:1</span>
+        </div>
+        <div class="ad-bottom">
+          <div class="ad-headline">They Tried to Ban the Plant. We Built a Movement.</div>
+          <div class="ad-sub">2026 Compliant Craft CBD Flower • Batch #026 Now Live</div>
+        </div>
+      </div>
+      <div class="ad-frame ad-2">
+        <div class="ad-top">
+          <span class="ad-pill">PROMO LAUNCH AD • 1:1</span>
+        </div>
+        <div class="ad-bottom">
+          <div class="ad-headline">The Speakeasy Reserve</div>
+          <div class="ad-sub">45-Day Glass-Cured Indoor Hemp • 19.4% CBD • COA Verified</div>
+        </div>
+      </div>
+      <div class="ad-frame ad-3">
+        <div class="ad-top">
+          <span class="ad-pill">MERCH DROP • 1:1</span>
+        </div>
+        <div class="ad-bottom">
+          <div class="ad-headline">Wear American Resilience.</div>
+          <div class="ad-sub">Heavyweight Tees &amp; Embroidered Heritage Caps • Est. 2026</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 04: WEBSITE DESIGN CONCEPT -->
+  <section class="deck-section" id="website" style="border-bottom:none;">
+    <div class="sec-head">
+      <div>
+        <div class="sec-num">DELIVERABLE 04</div>
+        <h2 class="sec-title">Website Design Concept (Desktop &amp; Mobile)</h2>
+      </div>
+      <p class="sec-desc">Live interactive e-commerce storefront prototype demonstrating desktop &amp; mobile responsiveness, batch COA trust signals, and luxury product cards.</p>
+    </div>
+
+    <div class="web-concept-grid">
+      <div>
+        <div style="font-family:'Oswald',sans-serif; font-size:11px; letter-spacing:0.18em; color:var(--gold); margin-bottom:10px;">DESKTOP HOMEPAGE MOCKUP (1440PX)</div>
+        <div class="browser-frame">
+          <div class="browser-bar">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <div class="url-bar">https://prohibitionhemp.co</div>
+            <div style="font-size:11px; color:var(--gold);">LIVE PREVIEW</div>
+          </div>
+          <div class="iframe-wrap">
+            <iframe class="desktop-iframe" src="website-concept.html" title="Desktop Homepage Concept"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div style="font-family:'Oswald',sans-serif; font-size:11px; letter-spacing:0.18em; color:var(--gold); margin-bottom:10px; text-align:center;">MOBILE HOMEPAGE MOCKUP (390PX)</div>
+        <div class="phone-frame">
+          <div class="phone-notch"><span></span></div>
+          <iframe class="phone-iframe" src="website-concept.html" title="Mobile Homepage Concept"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <div class="open-proto-row">
+      <div>
+        <strong style="font-family:'Cinzel', serif; font-size:18px;">Interactive Full-Screen Storefront Prototype</strong>
+        <p style="font-size:13px; color:var(--cream-muted);">Test weight selectors, product layout, and add-to-bag interactions in a dedicated browser tab.</p>
+      </div>
+      <a href="website-concept.html" target="_blank" class="topbar-cta" style="padding:13px 26px; font-size:12px;">Launch Full Website Concept ↗</a>
+    </div>
+  </section>
+
+  <div class="toast-copy" id="toastCopy"></div>
+
+  <script>
+    function setLogoStage(mode) {
+      document.querySelectorAll('[data-dynamic="true"]').forEach(el => {
+        el.classList.remove('light', 'dark', 'sage');
+        el.classList.add(mode);
+      });
+    }
+    function copyHex(hex) {
+      if (navigator.clipboard) navigator.clipboard.writeText(hex);
+      const t = document.getElementById('toastCopy');
+      t.textContent = `Copied ${hex} to clipboard`;
+      t.style.display = 'block';
+      clearTimeout(window._copyTimer);
+      window._copyTimer = setTimeout(() => { t.style.display = 'none'; }, 2000);
+    }
+  </script>
+</body>
+</html>

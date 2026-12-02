@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Prohibition Hemp Co. Full-Color Emblem">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DFBE74"/>
+      <stop offset="50%" stop-color="#C59B43"/>
+      <stop offset="100%" stop-color="#9A7227"/>
+    </linearGradient>
+  </defs>
+  <!-- Stepped Art Deco Octagonal Crest -->
+  <polygon points="62,16 178,16 224,62 224,178 178,224 62,224 16,178 16,62" fill="#141210" stroke="url(#goldGrad)" stroke-width="4"/>
+  <polygon points="68,26 172,26 214,68 214,172 172,214 68,214 26,172 26,68" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" stroke-opacity="0.75"/>
+  <!-- Corner Art Deco Accents -->
+  <path d="M62,16 L68,26 M178,16 L172,26 M224,62 L214,68 M224,178 L214,172 M178,224 L172,214 M62,224 L68,214 M16,178 L26,172 M16,62 L26,68" stroke="url(#goldGrad)" stroke-width="1.5"/>
+  <!-- Subtle Radiating Speakeasy Sunburst Lines -->
+  <g stroke="url(#goldGrad)" stroke-width="0.9" stroke-opacity="0.28">
+    <line x1="120" y1="125" x2="120" y2="34"/>
+    <line x1="120" y1="125" x2="82" y2="38"/>
+    <line x1="120" y1="125" x2="158" y2="38"/>
+    <line x1="120" y1="125" x2="48" y2="56"/>
+    <line x1="120" y1="125" x2="192" y2="56"/>
+    <line x1="120" y1="125" x2="36" y2="92"/>
+    <line x1="120" y1="125" x2="204" y2="92"/>
+  </g>
+  <!-- Inner Arch Frame -->
+  <path d="M52,168 L52,96 A68,68 0 0,1 188,96 L188,168 Z" fill="#141210" fill-opacity="0.78" stroke="url(#goldGrad)" stroke-width="1.6"/>
+  <!-- Geometric 5-Leaflet Botanical Hemp Crest -->
+  <g fill="url(#goldGrad)">
+    <!-- Center Leaflet -->
+    <path d="M120,46 C128,68 128,98 120,126 C112,98 112,68 120,46 Z"/>
+    <!-- Upper-Left Leaflet -->
+    <path d="M72,72 C92,83 108,103 118,128 C98,113 82,95 72,72 Z"/>
+    <!-- Upper-Right Leaflet -->
+    <path d="M168,72 C158,95 142,113 122,128 C132,103 148,83 168,72 Z"/>
+    <!-- Lower-Left Leaflet -->
+    <path d="M64,116 C85,115 104,121 117,132 C98,133 80,127 64,116 Z"/>
+    <!-- Lower-Right Leaflet -->
+    <path d="M176,116 C160,127 142,133 123,132 C136,121 155,115 176,116 Z"/>
+    <!-- Stem -->
+    <rect x="118.5" y="128" width="3" height="22" rx="1.5"/>
+  </g>
+  <!-- Center Botanical Vein Detail -->
+  <g stroke="#141210" stroke-width="1.2" stroke-linecap="round">
+    <line x1="120" y1="58" x2="120" y2="124"/>
+    <line x1="82" y1="81" x2="115" y2="123"/>
+    <line x1="158" y1="81" x2="125" y2="123"/>
+  </g>
+  <!-- Vintage Monogram & Year Banner -->
+  <line x1="68" y1="158" x2="172" y2="158" stroke="url(#goldGrad)" stroke-width="1.2"/>
+  <text x="120" y="182" text-anchor="middle" fill="#F3EDE0" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" letter-spacing="5">PHC</text>
+  <text x="120" y="198" text-anchor="middle" fill="#C59B43" font-family="Georgia, 'Times New Roman', serif" font-size="8.5" letter-spacing="3.5">EST • 2026</text>
+</svg>

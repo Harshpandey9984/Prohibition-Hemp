@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prohibition Hemp Co. — Craft Compliant CBD Hemp Flower (Est. 2026)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600&family=Oswald:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --charcoal: #141210;
+      --espresso: #1C1815;
+      --walnut: #26201B;
+      --cream: #F3EDE0;
+      --cream-muted: #B8AE9E;
+      --gold: #C59B43;
+      --gold-bright: #DFBE74;
+      --gold-dim: rgba(197, 155, 67, 0.28);
+      --sage: #4A5D4E;
+      --crimson: #8C2D2D;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--charcoal);
+      color: var(--cream);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* Compliance Announcement Bar */
+    .compliance-bar {
+      background: #0D0B0A;
+      border-bottom: 1px solid var(--gold-dim);
+      padding: 8px 20px;
+      text-align: center;
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+    }
+
+    /* Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(20, 18, 16, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--gold-dim);
+      padding: 14px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--cream-muted);
+    }
+    .nav-links a:hover { color: var(--gold-bright); }
+
+    .nav-logo img { height: 46px; display: block; }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .btn-ghost {
+      border: 1px solid var(--gold-dim);
+      padding: 8px 16px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--cream);
+      background: transparent;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold-bright); }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #DFBE74, #C59B43, #9D7629);
+      color: #141210;
+      border: none;
+      padding: 13px 28px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: transform 0.2s, filter 0.2s;
+      display: inline-block;
+    }
+    .btn-gold:hover { filter: brightness(1.08); transform: translateY(-1px); }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: 82vh;
+      display: flex;
+      align-items: center;
+      padding: 72px 60px;
+      background-image:
+        linear-gradient(90deg, rgba(16, 14, 12, 0.96) 0%, rgba(16, 14, 12, 0.82) 42%, rgba(16, 14, 12, 0.25) 100%),
+        url('assets/hero-banner.jpg');
+      background-size: cover;
+      background-position: center right;
+      border-bottom: 1px solid var(--gold-dim);
+    }
+
+    .hero-inner {
+      max-width: 580px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 18px;
+    }
+    .hero-eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    .hero h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(36px, 5vw, 60px);
+      line-height: 1.08;
+      letter-spacing: 0.04em;
+      color: var(--cream);
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px;
+      color: #D6CEC0;
+      margin-bottom: 32px;
+      max-width: 490px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    /* Trust / Compliance Strip */
+    .trust-strip {
+      background: var(--espresso);
+      border-bottom: 1px solid var(--gold-dim);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      text-align: center;
+    }
+    .trust-item {
+      padding: 20px 16px;
+      border-right: 1px solid var(--gold-dim);
+    }
+    .trust-item:last-child { border-right: none; }
+    .trust-item strong {
+      display: block;
+      font-family: 'Cinzel', serif;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      color: var(--gold-bright);
+      margin-bottom: 4px;
+    }
+    .trust-item span {
+      font-size: 12px;
+      color: var(--cream-muted);
+    }
+
+    /* Sections */
+    .section {
+      padding: 84px 60px;
+      max-width: 1320px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+    .section-kicker {
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+    .section-title {
+      font-family: 'Cinzel', serif;
+      font-size: 34px;
+      letter-spacing: 0.06em;
+      color: var(--cream);
+      margin-bottom: 12px;
+    }
+    .deco-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 14px auto 0;
+      max-width: 240px;
+    }
+    .deco-divider span {
+      flex: 1;
+      height: 1px;
+      background: var(--gold-dim);
+    }
+    .deco-diamond {
+      width: 8px;
+      height: 8px;
+      background: var(--gold);
+      transform: rotate(45deg);
+    }
+
+    /* Product Grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .product-card {
+      background: var(--espresso);
+      border: 1px solid var(--gold-dim);
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.25s, transform 0.25s;
+      position: relative;
+    }
+    .product-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-4px);
+    }
+
+    .batch-stamp {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      z-index: 3;
+      background: rgba(20, 18, 16, 0.9);
+      border: 1px solid var(--gold);
+      padding: 4px 10px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      color: var(--gold-bright);
+    }
+
+    .coa-pill {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      z-index: 3;
+      background: var(--sage);
+      color: var(--cream);
+      padding: 4px 10px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 10px;
+      letter-spacing: 0.14em;
+    }
+
+    .product-media {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #0F0D0B;
+      border-bottom: 1px solid var(--gold-dim);
+    }
+    .product-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s;
+    }
+    .product-card:hover .product-media img { transform: scale(1.04); }
+
+    .product-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-type {
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .product-name {
+      font-family: 'Cinzel', serif;
+      font-size: 20px;
+      color: var(--cream);
+      margin-bottom: 8px;
+    }
+    .product-notes {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 14px;
+      color: var(--cream-muted);
+      margin-bottom: 16px;
+    }
+
+    .potency-row {
+      display: flex;
+      justify-content: space-between;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      padding: 10px 0;
+      margin-bottom: 16px;
+      font-size: 12px;
+      color: var(--cream-muted);
+    }
+    .potency-row strong { color: var(--cream); font-family: 'Oswald', sans-serif; letter-spacing: 0.08em; }
+
+    .weight-pills {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .weight-pill {
+      flex: 1;
+      text-align: center;
+      padding: 6px 8px;
+      border: 1px solid var(--gold-dim);
+      font-family: 'Oswald', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      cursor: pointer;
+      background: transparent;
+      color: var(--cream-muted);
+    }
+    .weight-pill.active, .weight-pill:hover {
+      border-color: var(--gold);
+      background: rgba(197, 155, 67, 0.14);
+      color: var(--gold-bright);
+    }
+
+    .product-footer {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .price {
+      font-family: 'Cinzel', serif;
+      font-size: 20px;
+      color: var(--gold-bright);
+    }
+
+    /* Heritage Split Feature */
+    .heritage-band {
+      background: var(--cream);
+      color: var(--charcoal);
+      padding: 84px 60px;
+      border-top: 3px solid var(--gold);
+      border-bottom: 3px solid var(--gold);
+    }
+    .heritage-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .heritage-frame {
+      border: 2px solid var(--charcoal);
+      padding: 12px;
+      background: #EAE2D3;
+    }
+    .heritage-frame img {
+      width: 100%;
+      display: block;
+    }
+    .heritage-copy .section-kicker { color: var(--crimson); }
+    .heritage-copy h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 36px;
+      line-height: 1.15;
+      color: var(--charcoal);
+      margin-bottom: 18px;
+    }
+    .heritage-copy p {
+      font-size: 16px;
+      color: #3A332C;
+      margin-bottom: 18px;
+    }
+    .heritage-quote {
+      border-left: 3px solid var(--gold);
+      padding-left: 18px;
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 18px;
+      color: #1E1815;
+      margin: 24px 0;
+    }
+
+    /* Merch Banner */
+    .merch-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+      background: var(--espresso);
+      border: 1px solid var(--gold-dim);
+      padding: 36px;
+    }
+    .merch-grid img { width: 100%; display: block; border: 1px solid var(--gold-dim); }
+
+    /* Footer */
+    .footer {
+      background: #0D0B0A;
+      border-top: 1px solid var(--gold-dim);
+      padding: 56px 60px 32px;
+    }
+    .footer-grid {
+      max-width: 1240px;
+      margin: 0 auto 40px;
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr 1fr;
+      gap: 36px;
+    }
+    .footer h4 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+    .footer ul { list-style: none; font-size: 13px; color: var(--cream-muted); }
+    .footer li { margin-bottom: 8px; }
+    .footer-legal {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      font-size: 11px;
+      color: #7D7366;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Cart Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--espresso);
+      border: 1px solid var(--gold);
+      color: var(--cream);
+      padding: 14px 20px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      display: none;
+      z-index: 100;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+    }
+
+    @media (max-width: 960px) {
+      .navbar { padding: 14px 20px; }
+      .nav-links { display: none; }
+      .hero { padding: 56px 24px; min-height: 70vh; }
+      .trust-strip { grid-template-columns: repeat(2, 1fr); }
+      .section { padding: 56px 20px; }
+      .product-grid, .heritage-inner, .merch-grid, .footer-grid { grid-template-columns: 1fr; }
+      .heritage-band { padding: 56px 20px; }
+      .footer { padding: 44px 20px 28px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="compliance-bar">
+    2026 Federal Hemp Compliant (&lt;0.3% Δ9-THC) • Third-Party Lab Tested (COA) • Free Discreet Shipping Over $75
+  </div>
+
+  <header class="navbar">
+    <nav class="nav-links">
+      <a href="#reserve">Reserve Flower</a>
+      <a href="#story">Our Stand</a>
+      <a href="#merch">Apparel</a>
+      <a href="#coa">Lab Reports</a>
+    </nav>
+    <a href="#" class="nav-logo">
+      <img src="logos/primary-horizontal-darkbg.svg" alt="Prohibition Hemp Co." />
+    </a>
+    <div class="nav-actions">
+      <a href="index.html" class="btn-ghost">← Brand Deck</a>
+      <button class="btn-gold" id="cart-btn" onclick="showToast('Reserve Bag: ' + cartCount + (cartCount === 1 ? ' item' : ' items'))">Bag (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">Est. 2026 • American Craft Botanicals</div>
+      <h1>They Outlawed the Spirit. Never the Craft.</h1>
+      <p>Small-batch, federally compliant CBD hemp flower cured in amber apothecary glass—forged for resilience, independence, and the enduring culture of the American hemp plant.</p>
+      <div class="hero-cta-row">
+        <a href="#reserve" class="btn-gold">Shop Reserve Flower</a>
+        <a href="#story" class="btn-ghost" style="padding: 13px 24px;">Read the 2026 Manifesto</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-strip">
+    <div class="trust-item">
+      <strong>2026 Compliant</strong>
+      <span>Verified &lt;0.3% Δ9-THC Farm-Bill Legal</span>
+    </div>
+    <div class="trust-item">
+      <strong>Small-Batch Cured</strong>
+      <span>Slow-cured 45 days in UV amber glass</span>
+    </div>
+    <div class="trust-item">
+      <strong>Batch-Stamped COA</strong>
+      <span>Full cannabinoid &amp; terpene panels</span>
+    </div>
+    <div class="trust-item">
+      <strong>American Grown</strong>
+      <span>Single-origin organic heritage farms</span>
+    </div>
+  </div>
+
+  <section class="section" id="reserve">
+    <div class="section-header">
+      <div class="section-kicker">The Speakeasy Cellar</div>
+      <h2 class="section-title">Featured Reserve Drops</h2>
+      <div class="deco-divider"><span></span><div class="deco-diamond"></div><span></span></div>
+    </div>
+
+    <div class="product-grid">
+      <!-- Product 1 -->
+      <article class="product-card">
+        <div class="batch-stamp">BATCH #26-014</div>
+        <div class="coa-pill">COA VERIFIED</div>
+        <div class="product-media">
+          <img src="assets/product-bourbon-kush.jpg" alt="1929 Bourbon Kush CBD Flower" />
+        </div>
+        <div class="product-body">
+          <div class="product-type">Indoor Craft CBD Flower</div>
+          <h3 class="product-name">1929 Bourbon Kush</h3>
+          <p class="product-notes">Toasted oak, cracked black pepper, sweet pine resin.</p>
+          <div class="potency-row">
+            <span>CBD: <strong>19.4%</strong></span>
+            <span>Terpenes: <strong>2.8%</strong></span>
+            <span>Δ9-THC: <strong>0.18%</strong></span>
+          </div>
+          <div class="weight-pills">
+            <button class="weight-pill active" onclick="selectWeight(this, '$42')">3.5G</button>
+            <button class="weight-pill" onclick="selectWeight(this, '$76')">7.0G</button>
+            <button class="weight-pill" onclick="selectWeight(this, '$138')">14G</button>
+          </div>
+          <div class="product-footer">
+            <span class="price">$42</span>
+            <button class="btn-gold" onclick="addToCart('1929 Bourbon Kush', this)">Add to Bag</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="product-card">
+        <div class="batch-stamp">BATCH #26-019</div>
+        <div class="coa-pill">COA VERIFIED</div>
+        <div class="product-media">
+          <img src="assets/hero-banner.jpg" alt="Speakeasy Velvet Haze CBD Flower" />
+        </div>
+        <div class="product-body">
+          <div class="product-type">Living-Soil Sativa Hemp</div>
+          <h3 class="product-name">Speakeasy Velvet Haze</h3>
+          <p class="product-notes">Blood orange zest, wildflower honey, warm cedar.</p>
+          <div class="potency-row">
+            <span>CBD: <strong>17.8%</strong></span>
+            <span>Terpenes: <strong>3.1%</strong></span>
+            <span>Δ9-THC: <strong>0.21%</strong></span>
+          </div>
+          <div class="weight-pills">
+            <button class="weight-pill active" onclick="selectWeight(this, '$40')">3.5G</button>
+            <button class="weight-pill" onclick="selectWeight(this, '$72')">7.0G</button>
+            <button class="weight-pill" onclick="selectWeight(this, '$130')">14G</button>
+          </div>
+          <div class="product-footer">
+            <span class="price">$40</span>
+            <button class="btn-gold" onclick="addToCart('Speakeasy Velvet Haze', this)">Add to Bag</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="product-card">
+        <div class="batch-stamp">LIMITED DROP</div>
+        <div class="coa-pill">HERITAGE APPAREL</div>
+        <div class="product-media">
+          <img src="assets/merch-mockup.jpg" alt="Prohibition Heritage Tee & Cap Bundle" />
+        </div>
+        <div class="product-body">
+          <div class="product-type">Speakeasy Dry Goods</div>
+          <h3 class="product-name">Founder's Tee &amp; Cap Set</h3>
+          <p class="product-notes">10oz washed charcoal cotton tee + embroidered canvas cap.</p>
+          <div class="potency-row">
+            <span>Fabric: <strong>100% US Cotton</strong></span>
+            <span>Fit: <strong>Boxy Heritage</strong></span>
+          </div>
+          <div class="weight-pills">
+            <button class="weight-pill active" onclick="selectWeight(this, '$68')">M</button>
+            <button class="weight-pill" onclick="selectWeight(this, '$72')">L</button>
+            <button class="weight-pill" onclick="selectWeight(this, '$76')">XL</button>
+          </div>
+          <div class="product-footer">
+            <span class="price">$68</span>
+            <button class="btn-gold" onclick="addToCart('Founder\'s Tee & Cap Set', this)">Add to Bag</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="heritage-band" id="story">
+    <div class="heritage-inner">
+      <div class="heritage-frame">
+        <img src="assets/packaging-mockup.jpg" alt="Prohibition Hemp Co. Packaging" />
+      </div>
+      <div class="heritage-copy">
+        <div class="section-kicker">Born of the 2026 Restrictions</div>
+        <h2>Resilience Bottled in Amber Glass.</h2>
+        <p>When federal regulations shifted in 2026, generic brands folded. Prohibition Hemp Co. doubled down on uncompromising agricultural standards, radical lab transparency, and unapologetic American craftsmanship.</p>
+        <blockquote class="heritage-quote">
+          “Prohibition never erased American spirit—it refined it. Our flower honors every grower who stood their ground.”
+        </blockquote>
+        <a href="#reserve" class="btn-gold">Explore Batch #026</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="merch">
+    <div class="merch-grid">
+      <img src="assets/merch-mockup.jpg" alt="Prohibition Hemp Co. Merchandise" />
+      <div>
+        <div class="section-kicker">Dry Goods &amp; Provisions</div>
+        <h2 class="section-title" style="text-align:left; font-size:28px;">The Heritage Apparel Collection</h2>
+        <p style="color:var(--cream-muted); margin-bottom:24px;">Heavyweight enzyme-washed tees and structured canvas caps stitched with our octagonal PHC crest. Built to age like vintage workwear.</p>
+        <button class="btn-gold" onclick="addToCart('Heritage Cap')">Shop Provisions</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="coa">
+    <div class="footer-grid">
+      <div>
+        <img src="logos/primary-horizontal-darkbg.svg" alt="Prohibition Hemp Co." style="height:44px; margin-bottom:14px;" />
+        <p style="font-size:13px; color:var(--cream-muted); max-width:300px;">Premium, federally compliant CBD hemp flower and American craft dry goods. Est. 2026.</p>
+      </div>
+      <div>
+        <h4>Provisions</h4>
+        <ul>
+          <li><a href="#reserve">Reserve CBD Flower</a></li>
+          <li><a href="#reserve">Pre-Roll Tins</a></li>
+          <li><a href="#merch">Heritage Apparel</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Transparency</h4>
+        <ul>
+          <li><a href="#coa">Batch COA Lookup</a></li>
+          <li><a href="#story">2026 Compliance Guide</a></li>
+          <li><a href="#story">Organic Cultivation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Dispatch</h4>
+        <ul>
+          <li>support@prohibitionhemp.co</li>
+          <li>21+ Adult Signature Policy</li>
+          <li>Wholesale Inquiries</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>© 2026 Prohibition Hemp Co. All Rights Reserved.</span>
+      <span>All products contain &lt;0.3% Δ9-THC by dry weight and comply with applicable federal hemp standards. For adults 21+.</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    let cartCount = 0;
+    function selectWeight(btn, price) {
+      const card = btn.closest('.product-card');
+      card.querySelectorAll('.weight-pill').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      card.querySelector('.price').textContent = price;
+    }
+    function addToCart(name, btn) {
+      cartCount++;
+      document.getElementById('cart-count').textContent = cartCount;
+      let detail = '';
+      if (btn) {
+        const card = btn.closest('.product-card');
+        if (card) {
+          const activeVariant = card.querySelector('.weight-pill.active');
+          const priceEl = card.querySelector('.price');
+          if (activeVariant && priceEl) {
+            detail = ` (${activeVariant.textContent} • ${priceEl.textContent})`;
+          }
+        }
+      }
+      showToast(`Added "${name}${detail}" to your Reserve Bag`);
+    }
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.style.display = 'block';
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => { t.style.display = 'none'; }, 2600);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Prohibition Hemp Co. Single-Color Emblem">
+  <!-- Stepped Art Deco Octagonal Crest (Single-Color Stamp) -->
+  <polygon points="62,16 178,16 224,62 224,178 178,224 62,224 16,178 16,62" fill="none" stroke="#141210" stroke-width="5"/>
+  <polygon points="68,26 172,26 214,68 214,172 172,214 68,214 26,172 26,68" fill="none" stroke="#141210" stroke-width="1.8"/>
+  <path d="M52,168 L52,96 A68,68 0 0,1 188,96 L188,168 Z" fill="none" stroke="#141210" stroke-width="2"/>
+  <!-- Geometric 5-Leaflet Botanical Hemp Crest -->
+  <g fill="#141210">
+    <path d="M120,46 C128,68 128,98 120,126 C112,98 112,68 120,46 Z"/>
+    <path d="M72,72 C92,83 108,103 118,128 C98,113 82,95 72,72 Z"/>
+    <path d="M168,72 C158,95 142,113 122,128 C132,103 148,83 168,72 Z"/>
+    <path d="M64,116 C85,115 104,121 117,132 C98,133 80,127 64,116 Z"/>
+    <path d="M176,116 C160,127 142,133 123,132 C136,121 155,115 176,116 Z"/>
+    <rect x="118.5" y="128" width="3" height="22" rx="1.5"/>
+  </g>
+  <line x1="68" y1="158" x2="172" y2="158" stroke="#141210" stroke-width="1.5"/>
+  <text x="120" y="182" text-anchor="middle" fill="#141210" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" letter-spacing="5">PHC</text>
+  <text x="120" y="198" text-anchor="middle" fill="#141210" font-family="Georgia, 'Times New Roman', serif" font-size="8.5" letter-spacing="3.5">EST • 2026</text>
+</svg>
